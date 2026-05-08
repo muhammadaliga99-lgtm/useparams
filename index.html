@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React useParams Mastery | Premium Course</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="bg-glow"></div>
+    
+    <nav class="navbar">
+        <div class="logo">REACT<span>HOOKS</span></div>
+        <div class="nav-links">
+            <a href="#" class="active">Darslik</a>
+            <a href="#">Amaliyot</a>
+            <a href="#">Sertifikat</a>
+        </div>
+        <div class="user-profile">
+            <div class="xp-bar"><div class="progress"></div></div>
+            <span class="rank">LEVEL 7</span>
+        </div>
+    </nav>
+
+    <main class="container">
+        <aside class="sidebar">
+            <h3>MUNDARIJA</h3>
+            <ul id="lesson-list">
+                <li class="active" onclick="loadContent(0)">
+                    <i class="fas fa-play-circle"></i>
+                    <span>useParams nima?</span>
+                </li>
+                <li onclick="loadContent(1)">
+                    <i class="fas fa-code"></i>
+                    <span>Route sozlamalari</span>
+                </li>
+                <li onclick="loadContent(2)">
+                    <i class="fas fa-vial"></i>
+                    <span>Dinamik ID bilan ishlash</span>
+                </li>
+                <li onclick="loadContent(3)">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Yakuniy Test</span>
+                </li>
+            </ul>
+        </aside>
+
+        <section class="content-area" id="main-content">
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
